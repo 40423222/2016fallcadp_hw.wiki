@@ -14,11 +14,13 @@ cls <br />`清除紀錄(Clear the record)`
 
 git clone **git profile的網址** <br />`拉到近端`
 
+git clone **git profile的網址 代稱**<br />`拉到近端 並給予代稱`
+
 git branch <br />`查看現在之分支(View now branch)`
 
 git branch **set up branch name** <br />`建立分支`
 
- git checkout **Switch branch name** <br />`切換分支`
+git checkout **Switch branch name** <br />`切換分支`
 
 git config --global user.name **"your github login account name"** <br />`更改人git的身分`
 
