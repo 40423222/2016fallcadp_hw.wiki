@@ -1,14 +1,16 @@
 在近端, 取下某一倉儲的所有資料, 包括子模組與子模組下的子子模組等:
-***
+
+**slot name**: ‵切換槽`
+
 cd **exist file name** `到達這檔`
 
 cd .. `回前一層之檔案(Back to the previous file)`
 
 cls `清除紀錄(Clear the record)`
 
-
-
 git clone **git profile的網址** `拉到近端`
+
+git branch `查看現在之分支(View now branch)`
 
 git branch **set up branch name** `建立分支`
 
