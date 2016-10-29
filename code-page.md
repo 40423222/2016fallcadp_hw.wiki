@@ -1,20 +1,20 @@
 在近端, 取下某一倉儲的所有資料, 包括子模組與子模組下的子子模組等:
 
-**slot name**: `切換槽`
+**slot name**: <br />`切換槽`
 
-cd **exist file name** `到達這檔`
+cd **exist file name** <br />`到達這檔`
 
-cd .. `回前一層之檔案(Back to the previous file)`
+cd .. <br />`回前一層之檔案(Back to the previous file)`
 
-cls `清除紀錄(Clear the record)`
+cls <br />`清除紀錄(Clear the record)`
 
-git clone **git profile的網址** `拉到近端`
+git clone **git profile的網址** <br />`拉到近端`
 
-git branch `查看現在之分支(View now branch)`
+git branch <br />`查看現在之分支(View now branch)`
 
-git branch **set up branch name** `建立分支`
+git branch **set up branch name** <br />`建立分支`
 
- git checkout **Switch branch name** `切換分支`
+ git checkout **Switch branch name** <br />`切換分支`
 
 2016fallcpa 為 2016Fall CP 計算機程式課程甲班的分組評量倉儲, 各分組的倉儲按照組序, 分別以 g1, g2, g3... 作為代號, 納入作為 submodules.
 
