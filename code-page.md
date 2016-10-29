@@ -2,7 +2,7 @@
 
 **slot name**: <br />`切換槽`
 
-cd **exist file name** <br />`到達這檔`
+cd **exist file name**                 <br />`到達這檔`
 
 cd .. <br />`回前一層之檔案(Back to the previous file)`
 
