@@ -20,11 +20,10 @@ git config --global user.name **"your github login account name"** <br />`更改
 
 git config --global user.email **you email account**<br />`更改人git的身分`
 
-git config --global http.proxy http://proxy.mde.tw:3128
+git config --global http.proxy http://proxy.mde.tw:3128<br />`對執行區之設定(School network)`
 
-git config --global https.proxy http://proxy.mde.tw:3128
+git config --global https.proxy http://proxy.mde.tw:3128<br />`對執行區之設定(School network)`
 
-github.com/mdecourse/2016fallcadp
 
 2016fallcpa 為 2016Fall CP 計算機程式課程甲班的分組評量倉儲, 各分組的倉儲按照組序, 分別以 g1, g2, g3... 作為代號, 納入作為 submodules.
 
