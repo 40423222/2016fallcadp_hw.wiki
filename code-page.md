@@ -1,6 +1,6 @@
 在近端, 取下某一倉儲的所有資料, 包括子模組與子模組下的子子模組等:
 
-git clone _**git profile的網址**_
+git clone **git profile的網址**
 
 git branch gh-pages 建立分支
 
