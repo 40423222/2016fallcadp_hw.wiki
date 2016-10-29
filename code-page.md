@@ -2,6 +2,10 @@
 
 **slot name**: <br />`切換槽`
 
+mkdir  **file name**<br />`新建立之檔案`
+
+dir<br />`查看檔案內容`
+
 cd **exist file name**<br />`到達這檔`
 
 cd .. <br />`回前一層之檔案(Back to the previous file)`
