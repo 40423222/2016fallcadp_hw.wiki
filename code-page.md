@@ -1,10 +1,18 @@
 在近端, 取下某一倉儲的所有資料, 包括子模組與子模組下的子子模組等:
 
-git clone **git profile的網址**
+cd **exist file name** `到達這檔`
 
-git branch gh-pages 建立分支
+cd .. 回前一層之檔案(Back to the previous file)
 
- git checkout gh-pages 或稱切換分支
+
+
+
+
+git clone **git profile的網址** 拉到近端
+
+git branch **set up branch name** 建立分支
+
+ git checkout **Switch branch name** 切換分支
 
  git submodule add -b gh-pages https://github.com/scrum-1/2016fallcp_ag100 g100 (表示要追蹤子模組的 gh-pages branch, 且之前已經將 2016fallcpa 倉儲的 default branch 設為 gh-pages, 因此 git clone 後 default 就是 gh-pages 分支), 就可以將 ag100 倉儲納入 g100 子目錄中, 且新增 .gitmodules 模組設定檔, 而且在 .git/config 與 .git/modules 目錄中新增子模組相關設定資料.
 
