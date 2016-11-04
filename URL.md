@@ -8,4 +8,4 @@
 
 <a href="https://bitbucket.org/">bitbucket</a><br/>`可有私人profile`
 
-<a bref="https://www.google.com.tw/webhp?sourceid=chrome-instant&rlz=1C1DIMA_enTW708TW708&ion=1&espv=2&ie=UTF-8#q=git%20remote%20add">git remote add</a><br/>`可用於多倉儲的遠端同步`
+<a href="https://www.google.com.tw/webhp?sourceid=chrome-instant&rlz=1C1DIMA_enTW708TW708&ion=1&espv=2&ie=UTF-8#q=git%20remote%20add">git remote add</a><br/>`可用於多倉儲的遠端同步`
