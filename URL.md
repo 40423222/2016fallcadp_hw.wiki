@@ -4,7 +4,7 @@
 
 課程導引影片: https://vimeo.com/user24079973 <br />`虎尾科大機械設計工程`
 
-課程導引倉儲:github.com/mdecourse/2016fallcadp <br />`2016fallcadp`
+課程導引倉儲:https://github.com/mdecourse/2016fallcadp <br />`2016fallcadp`
 
 <a href="https://bitbucket.org/">bitbucket</a><br/>`可有私人profile`
 
