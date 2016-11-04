@@ -6,4 +6,4 @@
 
 課程導引倉儲:github.com/mdecourse/2016fallcadp<br />`2016fallcadp`
 
-<a href="https://bitbucket.org/">bitbucket</a><br/>可有私人profile
+<a href="https://bitbucket.org/">bitbucket</a><br/>'可有私人profile'
