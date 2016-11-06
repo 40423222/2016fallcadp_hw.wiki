@@ -18,4 +18,4 @@ http://service.mde.tw/get_page/About
 
 <a href="https://vimeo.com">video</a> <br/>`影片區`
 
-Mercurial
+Mercurial<br/>`聽說比git還好用`
