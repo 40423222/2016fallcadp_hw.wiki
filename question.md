@@ -1,4 +1,4 @@
-怎建立syllabus.py用來當課程規劃 在CODE畫面案
+怎建立syllabus.py用來當課程規劃 在CODE畫面案Ceat wen file
 
 怎delete branch 要在近端才能消去(用指令git checkout -b <new_branch_name>)
 
