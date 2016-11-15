@@ -19,3 +19,5 @@ http://service.mde.tw/get_page/About
 <a href="https://vimeo.com">video</a> <br/>`影片區`
 
 Mercurial<br/>`聽說比git還好用`
+
+<a href="http://leoeditor.com/leo_toc.html">Leo</a><br/>`leo網站`
