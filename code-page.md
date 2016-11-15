@@ -59,3 +59,19 @@ git submodule update --init --recursive
 或者直接
 
 git clone --recursive repos-url
+
+git add -A
+
+git commit -m "Content changes"
+
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first merge the remote changes (e.g.,
+hint: 'git pull') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+Y:\tmp\2016fallcadp_hw>git pull origin gh-pages
+
+Y:\tmp\2016fallcadp_hw>git push origin gh-pages
+Username for 'https://github.com': 40423222
+Password for 'https://40423222@github.com':
