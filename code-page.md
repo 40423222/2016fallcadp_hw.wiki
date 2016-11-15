@@ -30,6 +30,12 @@ git config --global http.proxy http://proxy.mde.tw:3128<br />`對執行區之設
 
 git config --global https.proxy http://proxy.mde.tw:3128<br />`對執行區之設定(School network)`
 
+git add -A <br/>`對內容拍快照`
+
+git commit -m "Change the content"<br/>`更改的內容`
+
+git push origin gh-pages<br/>`上傳到git`
+
 **user name**.github.io<br/>`投影片:https://40423222.github.io/#/`
 
 
