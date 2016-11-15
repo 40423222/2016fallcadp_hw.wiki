@@ -24,6 +24,6 @@ Mercurial<br/>`聽說比git還好用`
 
 <a href="http://wiki.python.org.tw/Python/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%94%A8%E5%B0%B1%E4%B8%8A%E6%89%8B">python</a><br/>`python教學`
 
-<a href="https://help.github.com/">github help</a><br/>`可回答github的問題`
+<a href="https://help.github.com/">github help</a><br/>`可回答關於github的問題`
 
 <a hreh="https://www.typeform.com/">typeform</a><br/>`不知是啥`
