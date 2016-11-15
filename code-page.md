@@ -47,7 +47,7 @@ git config --global https.proxy http://proxy.mde.tw:3128<br />`對執行區之�
 當利用上述指令完成更新子模組的對應版本之後, 必須進行提交推送, 將改版資料送到遠端, 之後則透過 git submodule update --init --recursive 將此對應版本的子模組取到近端, 其中因為子模組中還有子模組, 而此更新對這些新加入的子子模組並沒有 --init, 因此下子模組更新時, 要納入 --init
 
 
-
+Ctrl + D U L R
 
 
 git clone repos-url
