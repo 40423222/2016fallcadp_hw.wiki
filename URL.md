@@ -31,3 +31,5 @@ Mercurial<br/>`聽說比git還好用`
 <a href="https://www.typeform.com/">typeform</a><br/>`不知是啥`
 
 <a href="http://www.freemake.com/tw/free_video_converter/">freemake video converter</a><br/>`轉音樂檔`
+
+<a href="http://mde.tw/2016fallcadp/blog/">虎科大MDE</a><br/>`MDE網頁`
