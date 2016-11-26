@@ -8,3 +8,4 @@ git config --global https.proxy http://proxy.mde.tw:3128
 1. 
 github.com/mdecourse/2016fallcadp
 
+Ctrl+left click on
