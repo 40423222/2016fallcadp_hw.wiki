@@ -45,3 +45,5 @@ Mercurial<br/>`聽說比git還好用`
 <a href="http://mde.tw/#/">mde URL page</a><br/>`MDE連結網頁`
 
 http://www.freecadweb.org/?lang=zh_TW
+
+https://www.google.com.tw/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=%E5%A2%9E+
