@@ -17,7 +17,7 @@
 
 <a href="https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%88%B6%E5%8D%95%E4%BD%8D">units</a><br/>`單位`
 
-# 等待完成
+# <a href=https://github.com/40423222/2016fallcadp_hw/wiki/URL#%E7%AD%89%E5%BE%85%E5%AE%8C%E6%88%90>等待完成</xc>
 <a href="https://www.google.com.tw/webhp?sourceid=chrome-instant&rlz=1C1DIMA_enTW708TW708&ion=1&espv=2&ie=UTF-8#q=git%20remote%20add">git remote add</a><br/>`可用於多倉儲的遠端同步`
 
 https://github.com/chiamingyen/linkage
