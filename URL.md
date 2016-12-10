@@ -19,8 +19,7 @@
 
 # Microsoft Word
 
-Alt+M = 前空行
-Ctrl+g = 搜尋
+Alt+M = 前空行<br/>Ctrl+g = 搜尋
 
 <a href=https://tw.answers.yahoo.com/question/index?qid=20080917000010KK07272>特殊符號</a><br/>``u或案住Alt`
 
