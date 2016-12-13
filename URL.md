@@ -57,3 +57,5 @@ https://www.google.com.tw/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=
 https://www.opencascade.com/
 
 https://cad.onshape.com/help/Content/cplane.htm
+
+Ctrl+click and mid click = right click T
