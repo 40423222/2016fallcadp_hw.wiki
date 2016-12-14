@@ -15,7 +15,7 @@
 
 <a href="https://cad.onshape.com/help/#sketch-tools.htm%3FTocPath%3DPart%2520Studios%7CSketch%2520Tools%7C_____0">onshape tool</a><br/>Onshape工具
 
-<a href="https://docs.google.com/document/d/18TqXfFnc84yUH8kGFHzOAub3qRCUsnNdW0BrJDDD0RQ/edit#heading=h.6ev9fns9cv5l">function<br/>`功能說明`
+<a href="https://docs.google.com/document/d/18TqXfFnc84yUH8kGFHzOAub3qRCUsnNdW0BrJDDD0RQ/edit#heading=h.6ev9fns9cv5l">function</a><br/>`功能說明`
 
 <a href="https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%88%B6%E5%8D%95%E4%BD%8D">units</a><br/>`單位`
 
