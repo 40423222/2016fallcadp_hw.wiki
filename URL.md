@@ -61,3 +61,6 @@ https://www.opencascade.com/
 https://cad.onshape.com/help/Content/cplane.htm
 
 Ctrl+click and mid click = right click T
+
+git pull origin gh-pages或git pull 將已改變的遠端內容拉至近端
+
