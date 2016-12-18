@@ -67,23 +67,6 @@ git pull origin gh-pages或git pull 將已改變的遠端內容拉至近端
 Microsoft Windows [版本 10.0.10586]
 (c) 2015 Microsoft Corporation. 著作權所有，並保留一切權利。
 
-Y:\>git config --global http.proxy http://proxy.mde.tw:3128
-
-Y:\>git config --global https.proxy http://proxy.mde.tw:3128
-
-Y:\>cd tmp
-
-Y:\tmp>git clone https://github.com/40423222/2016fallcadp_hw.git
-Cloning into '2016fallcadp_hw'...
-remote: Counting objects: 311, done.
-remote: Compressing objects: 100% (9/9), done.
-remote: Total 311 (delta 1), reused 0 (delta 0), pack-reused 302
-Receiving objects: 100% (311/311), 15.01 MiB | 1.47 MiB/s, done.
-Resolving deltas:  70% (60/85)
-Resolving deltas: 100% (85/85), done.
-
-Y:\tmp>cd 2016fallcadp_hw
-
 Y:\tmp\2016fallcadp_hw>git rm -f -r plugin/liquid_tags/test_data
 rm 'plugin/liquid_tags/test_data/content/notebooks/test_nbformat3.ipynb'
 rm 'plugin/liquid_tags/test_data/content/notebooks/test_nbformat4.ipynb'
@@ -94,49 +77,6 @@ rm 'plugin/liquid_tags/test_data/giphy.json'
 rm 'plugin/liquid_tags/test_data/pelicanconf.py'
 rm 'plugin/liquid_tags/test_data/pelicanhtml_2.tpl'
 rm 'plugin/liquid_tags/test_data/pelicanhtml_3.tpl'
-
-Y:\tmp\2016fallcadp_hw>git add -A
-
-Y:\tmp\2016fallcadp_hw>git commit -m "test_data"
-[gh-pages 4f1a81c] test_data
- 9 files changed, 1736 deletions(-)
- delete mode 100644 plugin/liquid_tags/test_data/content/notebooks/test_nbformat3.ipynb
- delete mode 100644 plugin/liquid_tags/test_data/content/notebooks/test_nbformat4.ipynb
- delete mode 100644 plugin/liquid_tags/test_data/content/test-ipython-notebook-nbformat3.md
- delete mode 100644 plugin/liquid_tags/test_data/content/test-ipython-notebook-nbformat4.md
- delete mode 100644 plugin/liquid_tags/test_data/flickr.json
- delete mode 100644 plugin/liquid_tags/test_data/giphy.json
- delete mode 100644 plugin/liquid_tags/test_data/pelicanconf.py
- delete mode 100644 plugin/liquid_tags/test_data/pelicanhtml_2.tpl
- delete mode 100644 plugin/liquid_tags/test_data/pelicanhtml_3.tpl
-
-Y:\tmp\2016fallcadp_hw>git config --global user.name "40423222"
-
-Y:\tmp\2016fallcadp_hw>git config --global user.email 40423222@gm.nfu.edu.tw
-
-Y:\tmp\2016fallcadp_hw>git push origin gh-pages
-Username for 'https://github.com': 40423222
-Password for 'https://40423222@github.com':
-Counting objects: 7, done.
-Delta compression using up to 8 threads.
-Compressing objects: 100% (4/4), done.
-Writing objects: 100% (4/4), 354 bytes | 0 bytes/s, done.
-Total 4 (delta 3), reused 0 (delta 0)
-remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
-To https://github.com/40423222/2016fallcadp_hw.git
-   784dde0..4f1a81c  gh-pages -> gh-pages
-
-Y:\tmp\2016fallcadp_hw>git commit -m "test"
-# On branch gh-pages
-nothing to commit, working directory clean
-
-Y:\tmp\2016fallcadp_hw>git clone https://github.com/40423222/2016fallcadp_hw.git
-Cloning into '2016fallcadp_hw'...
-remote: Counting objects: 318, done.
-remote: Compressing objects: 100% (15/15), done.
-remote: Total 318 (delta 3), reused 0 (delta 0), pack-reused 302 eceiving objects:  99% (315/318), 14.68 MiB | 1.88 MReceiving objects: 100% (318/318), 15.01 MiB | 1.91 MiB/s, done.
-Resolving deltas:  16% (14/87)
-Resolving deltas: 100% (87/87), done.
 
 Y:\tmp\2016fallcadp_hw>git push origin gh-pages
 Username for 'https://github.com': 40423222
@@ -202,134 +142,6 @@ From https://github.com/40423222/2016fallcadp_hw
  * branch            gh-pages   -> FETCH_HEAD
 Already up-to-date.
 
-Y:\tmp\2016fallcadp_hw>cd..
-
-Y:\tmp>git clone https://github.com/40423222/2016fallcadp_bg10.git g10
-Cloning into 'g10'...
-remote: Counting objects: 286, done.
-remote: Total 286 (delta 0), reused 0 (delta 0), pack-reused 286R
-Receiving objects: 100% (286/286), 39.34 MiB | 955.00 KiB/s, done.
-Resolving deltas: 100% (71/71), done.
-
-Y:\tmp>cd g10
-
-Y:\tmp\g10>git add -A
-
-Y:\tmp\g10>git commit -m "onshape"
-[gh-pages ff226f2] onshape
- 58 files changed, 7227 insertions(+)
- create mode 100644 Onshape Description/College Curriculum Outline.docx
- create mode 100644 Onshape Description/Managing your Onshape Account.docx
- rename {Week01 => Onshape Description/Week01}/1-1-Lesson Plan.docx (100%)
- rename {Week01 => Onshape Description/Week01}/1-2-Homework.docx (100%)
- rename {Week01 => Onshape Description/Week01}/1-3-Assessment.docx (100%)
- rename {Week02 => Onshape Description/Week02}/2-1-Lesson Plan.docx (100%)
- rename {Week02 => Onshape Description/Week02}/2-2-Homework.docx (100%)
- rename {Week02 => Onshape Description/Week02}/2-3-Assessment.docx (100%)
- rename {Week02 => Onshape Description/Week02}/Drawings for Homework - Week02/College - Week 5 - Part 1 Dwg.pdf (100%)
- rename {Week02 => Onshape Description/Week02}/Drawings for Homework - Week02/College - Week 5 - Part 2 Dwg.pdf (100%)
- rename {Week02 => Onshape Description/Week02}/Drawings for Homework - Week02/College - Week 5 - Part 3 Dwg.pdf (100%)
- rename {Week02 => Onshape Description/Week02}/Drawings for Homework - Week02/College - Week 5 - Part 4 Dwg.pdf (100%)
- rename {Week02 => Onshape Description/Week02}/Drawings for Homework - Week02/College - Week 5 - Part 5 Drawing - Week 2.pdf (100%)
- rename {Week03 => Onshape Description/Week03}/3-1-Lesson Plan.docx (100%)
- rename {Week03 => Onshape Description/Week03}/3-2-Homework.docx (100%)
- rename {Week03 => Onshape Description/Week03}/3-3-Assessment.docx (100%)
- create mode 100644 Onshape Description/Week04/4-1-Lesson Plan.docx
- create mode 100644 Onshape Description/Week04/4-2-Homework.docx
- create mode 100644 Onshape Description/Week04/4-3-Assessment.docx
- create mode 100644 Onshape Description/Week05/5-1-Lesson Plan.docx
- create mode 100644 Onshape Description/Week05/5-2-Homework.docx
- create mode 100644 Onshape Description/Week05/5-3-Assessment .docx
- create mode 100644 Onshape Description/Week05/Drawings for Homework - Week05/Week 5 Homework Q1.pdf
- create mode 100644 Onshape Description/Week05/Drawings for Homework - Week05/Week 5 Homework Q2 - End Hinge Dwg.pdf
- create mode 100644 Onshape Description/Week05/Drawings for Homework - Week05/Week 5 Homework Q2 - Long Arm Dwg.pdf
- create mode 100644 Onshape Description/Week05/Drawings for Homework - Week05/Week 5 Homework Q2 - Short Arm Dwg.pdf
- create mode 100644 Onshape Description/Week05/Drawings for Homework - Week05/Week 5 Homework Q2 - Threaded Hinge Dwg.pdf
- create mode 100644 Onshape Description/Week05/Drawings for Homework - Week05/Week 5 Homework Q3.pdf
- create mode 100644 Onshape Description/Week06/6-0-Special Instructions for Week 6.docx
- create mode 100644 Onshape Description/Week06/6-1-Lesson Plan (Individual).docx
- create mode 100644 Onshape Description/Week06/6-1-Lesson Plan (Student A).docx
- create mode 100644 Onshape Description/Week06/6-1-Lesson Plan (Student B).docx
- create mode 100644 Onshape Description/Week06/6-2-Homework.docx
- create mode 100644 Onshape Description/Week06/6-3-Assessment.docx
- create mode 100644 Onshape Description/Week06/Files to Import - Week06/Speaker_large.STEP
- create mode 100644 Onshape Description/Week06/Files to Import - Week06/Speaker_small.STEP
- create mode 100644 Onshape Description/Week07/7-1-Lesson Plan.docx
- create mode 100644 Onshape Description/Week07/7-2-Homework.docx
- create mode 100644 Onshape Description/Week07/7-3-Assessment.docx
- create mode 100644 Onshape Description/Week08/8-1-Lesson Plan.docx
- create mode 100644 Onshape Description/Week08/8-2-Homework.docx
- create mode 100644 Onshape Description/Week08/8-3-Assessment.docx
- create mode 100644 Onshape Description/Week09/9-1-Lesson Plan.docx
- create mode 100644 Onshape Description/Week09/9-2-Homework.docx
- create mode 100644 Onshape Description/Week09/9-3-Assessment.docx
- create mode 100644 Onshape Description/Week10/10-1-Lesson Plan.docx
- create mode 100644 Onshape Description/Week10/10-2-Homework.docx
- create mode 100644 Onshape Description/Week10/10-3-Assessment.docx
- create mode 100644 Onshape Description/Week10/Files to Import - Week10/Electric Motor.zip
- create mode 100644 Onshape Description/Week11/11-1-Lesson Plan.docx
- create mode 100644 Onshape Description/Week11/11-2-Homework.docx
- create mode 100644 Onshape Description/Week11/11-3-Assessment.docx
- create mode 100644 Onshape Description/Week11/Files to Import - Week11/Onshape.png
- create mode 100644 Onshape Description/Week12/12-1-Lesson Plan.docx
- create mode 100644 Onshape Description/Week12/12-2-Homework.docx
- create mode 100644 Onshape Description/Week12/12-3-Assessment.docx
- create mode 100644 Onshape Description/Week12/Course Wrap-Up.docx
- create mode 100644 Onshape Description/Week12/Files to Import - Week12/Mini_Chopper_PO_example.pdf
-
-Y:\tmp\g10>git push origin gh-pages
-Username for 'https://github.com': 40423222
-Password for 'https://40423222@github.com':
-Counting objects: 62, done.
-Delta compression using up to 8 threads.
-Compressing objects: 100% (59/59), done.
-Writing objects: 100% (61/61), 80.12 MiB | 6.00 MiB/s, done.
-Total 61 (delta 10), reused 0 (delta 0)
-remote: Resolving deltas: 100% (10/10), completed with 1 local objects.
-To https://github.com/40423222/2016fallcadp_bg10.git
-   cb1a4ac..ff226f2  gh-pages -> gh-pages
-
-Y:\tmp\g10>git rm -f -r plugin/liquid_tags/test_data
-rm 'plugin/liquid_tags/test_data/content/notebooks/test_nbformat3.ipynb'
-rm 'plugin/liquid_tags/test_data/content/notebooks/test_nbformat4.ipynb'
-rm 'plugin/liquid_tags/test_data/content/test-ipython-notebook-nbformat3.md'
-rm 'plugin/liquid_tags/test_data/content/test-ipython-notebook-nbformat4.md'
-rm 'plugin/liquid_tags/test_data/flickr.json'
-rm 'plugin/liquid_tags/test_data/giphy.json'
-rm 'plugin/liquid_tags/test_data/pelicanconf.py'
-rm 'plugin/liquid_tags/test_data/pelicanhtml_2.tpl'
-rm 'plugin/liquid_tags/test_data/pelicanhtml_3.tpl'
-
-Y:\tmp\g10>git add -A \
-fatal: '\' is outside repository
-
-Y:\tmp\g10>git add -A
-
-Y:\tmp\g10>git commit -m "test_data"
-[gh-pages 24c621d] test_data
- 9 files changed, 1736 deletions(-)
- delete mode 100644 plugin/liquid_tags/test_data/content/notebooks/test_nbformat3.ipynb
- delete mode 100644 plugin/liquid_tags/test_data/content/notebooks/test_nbformat4.ipynb
- delete mode 100644 plugin/liquid_tags/test_data/content/test-ipython-notebook-nbformat3.md
- delete mode 100644 plugin/liquid_tags/test_data/content/test-ipython-notebook-nbformat4.md
- delete mode 100644 plugin/liquid_tags/test_data/flickr.json
- delete mode 100644 plugin/liquid_tags/test_data/giphy.json
- delete mode 100644 plugin/liquid_tags/test_data/pelicanconf.py
- delete mode 100644 plugin/liquid_tags/test_data/pelicanhtml_2.tpl
- delete mode 100644 plugin/liquid_tags/test_data/pelicanhtml_3.tpl
-
-Y:\tmp\g10>git push origin gh-pages
-Username for 'https://github.com': 40423222
-Password for 'https://40423222@github.com':
-Counting objects: 7, done.
-Delta compression using up to 8 threads.
-Compressing objects: 100% (4/4), done.
-Writing objects: 100% (4/4), 360 bytes | 0 bytes/s, done.
-Total 4 (delta 3), reused 0 (delta 0)
-remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
-To https://github.com/40423222/2016fallcadp_bg10.git
-   ff226f2..24c621d  gh-pages -> gh-pages
-
 Y:\tmp\g10> git submodule init,
 usage: git core\git-submodule [--quiet] add [-b <branch>] [-f|--force] [--name <name>] [--reference <repository>] [--] <repository> [<path>]
    or: git core\git-submodule [--quiet] status [--cached] [--recursive] [--] [<path>...]
@@ -392,15 +204,7 @@ Receiving objects: 100% (209/209), 514.56 KiB | 300.00 KiB/s, done.
 Resolving deltas: 100% (42/42), done.
 Submodule path '40423251': checked out 'fc85b5f60361e7f26708a95b42398f874a358fe8'
 
-Y:\tmp\g10>.
-'.' 不是內部或外部命令、可執行的程式或批次檔。
 
-Y:\tmp\g10>
-Y:\tmp\g10>
-Y:\tmp\g10>
-Y:\tmp\g10>
-Y:\tmp\g10>
-Y:\tmp\g10>
 Y:\tmp\g10>git rm -f -r plugin/liquid_tags/test_data
 fatal: pathspec 'plugin/liquid_tags/test_data' did not match any files
 
@@ -514,6 +318,3 @@ Total 4 (delta 2), reused 0 (delta 0)
 remote: Resolving deltas: 100% (2/2), completed with 1 local objects.
 To https://github.com/40423222/2016fallcadp_bg10.git
    24c621d..d462bb6  gh-pages -> gh-pages
-
-Y:\tmp\g10>
-
