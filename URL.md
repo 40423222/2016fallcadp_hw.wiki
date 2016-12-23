@@ -42,7 +42,7 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 #影片
 ###Online影片
 <a href="https://vimeo.com">video</a><br/>`影片區`<br/>
-#####編輯
+#############################################編輯
 <a href="http://www.freemake.com/tw/free_video_converter/">freemake video converter</a><br/>`轉音樂檔`
 # Mercurial<br/>`聽說比git還好用`<br/>
 # Leo
