@@ -31,8 +31,6 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 # 防毒軟體
 <a href="http://ipctw.pixnet.net/blog/post/113230010-%5B%E9%9B%BB%E8%85%A6%E6%95%99%E5%AD%B8%5D2016%E6%9C%80%E6%96%B0%E9%9A%A8%E8%BA%AB%E7%A2%9F%E7%97%85%E6%AF%92:%E5%8F%AA%E6%9C%89%E5%87%BA%E7%8F%BE%E6%8D%B7%E5%BE%91(1">helper.vbs</a><br/>`隨身碟病毒 2016.12.21`
 
-# <a href=https://github.com/40423222/2016fallcadp_hw/wiki/URL#%E7%AD%89%E5%BE%85%E5%AE%8C%E6%88%90>等待完成</xc>
-
 # <a href="https://github.com/40423222/2016fallcadp_hw/wiki/code-page">指令</a><br/>
 <a href="https://www.google.com.tw/webhp?sourceid=chrome-instant&rlz=1C1DIMA_enTW708TW708&ion=1&espv=2&ie=UTF-8#q=git%20remote%20add">git remote add</a><br/>`可用於多倉儲的遠端同步`<br/>
 #github<br/>
@@ -70,8 +68,8 @@ https://cad.onshape.com/help/Content/cplane.htm
 
 Ctrl+click and mid click = right click T
 
-git pull origin gh-pages或git pull 將已改變的遠端內容拉至近端
-
+git pull origin gh-pages或git pull 將已改變的遠端內容拉至近端<br/>
+# <a href=https://github.com/40423222/2016fallcadp_hw/wiki/URL#%E7%AD%89%E5%BE%85%E5%AE%8C%E6%88%90>等待完成</xc><br/>
 Microsoft Windows [版本 10.0.10586]
 (c) 2015 Microsoft Corporation. 著作權所有，並保留一切權利。
 
