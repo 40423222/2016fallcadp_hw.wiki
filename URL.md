@@ -10,8 +10,10 @@
 
 # <a href="https://bitbucket.org/">Bitbucket</a>
 <a href="https://bitbucket.org/">bitbucket</a><br/>`可有私人profile`
-
-# <a href="https://www.onshape.com/">Onshape</a>
+#CAD
+###<a href="http://www.freecadweb.org/?lang=zh_TW">FreeCAD</a>`免費的繪畫軟體`
+<a href="http://www.freecadweb.org/?lang=zh_TW">FreeCAD</a>`免費的繪畫軟體`
+###<a href="https://www.onshape.com/">Onshape</a>
 <a href="https://www.onshape.com/">onshape</a> <br/>`繪畫軟體`
 
 <a href="https://cad.onshape.com/help/#sketch-tools.htm%3FTocPath%3DPart%2520Studios%7CSketch%2520Tools%7C_____0">onshape tool</a><br/>Onshape工具
@@ -61,7 +63,6 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 <a href="https://www.typeform.com/">typeform</a><br/>`不知是啥`
 
 
-http://www.freecadweb.org/?lang=zh_TW
 
 https://www.google.com.tw/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=%E5%A2%9E+
 
