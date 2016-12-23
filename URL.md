@@ -5,7 +5,8 @@
 
 課程導引影片: https://vimeo.com/user24079973 <br />`虎科大MDE video`
 
-課程導引倉儲:https://github.com/mdecourse/2016fallcadp <br />`2016fallcadp`
+課程導引倉儲:https://github.com/mdecourse/2016fallcadp <br />`2016fallcadp`<br/>
+<a href="http://service.mde.tw/get_page/About"> CADLAB 服務網站</a>
 
 # <a href="https://bitbucket.org/">Bitbucket</a>
 <a href="https://bitbucket.org/">bitbucket</a><br/>`可有私人profile`
@@ -33,20 +34,21 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 # <a href=https://github.com/40423222/2016fallcadp_hw/wiki/URL#%E7%AD%89%E5%BE%85%E5%AE%8C%E6%88%90>等待完成</xc>
 
 # <a href="https://github.com/40423222/2016fallcadp_hw/wiki/code-page">指令</a><br/>
-<a href="https://www.google.com.tw/webhp?sourceid=chrome-instant&rlz=1C1DIMA_enTW708TW708&ion=1&espv=2&ie=UTF-8#q=git%20remote%20add">git remote add</a><br/>`可用於多倉儲的遠端同步`
+<a href="https://www.google.com.tw/webhp?sourceid=chrome-instant&rlz=1C1DIMA_enTW708TW708&ion=1&espv=2&ie=UTF-8#q=git%20remote%20add">git remote add</a><br/>`可用於多倉儲的遠端同步`<br/>
+# 其他人之github
+<a href="https://github.com/chiamingyen/linkage">chiamingyen/linkage</a><br/>
 
-https://github.com/chiamingyen/linkage
+# Online影片
+<a href="https://vimeo.com">video</a><br/>`影片區`
 
-http://service.mde.tw/get_page/About
-
-<a href="https://vimeo.com">video</a> <br/>`影片區`
-
-Mercurial<br/>`聽說比git還好用`
-
+# Mercurial<br/>`聽說比git還好用`<br/>
+# Leo
 <a href="http://leoeditor.com/leo_toc.html">Leo</a><br/>`leo網站`
 
 <a href="http://wiki.python.org.tw/Python/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%94%A8%E5%B0%B1%E4%B8%8A%E6%89%8B">python</a><br/>`python教學`
-
+# 1
+##2
+### 3
 <a href="https://help.github.com/">github help</a><br/>`可回答關於github的問題`
 
 <a href="https://www.typeform.com/">typeform</a><br/>`不知是啥`
