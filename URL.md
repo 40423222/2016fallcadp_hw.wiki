@@ -48,6 +48,7 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 未有相關之料`聽說比git還好用`
 # Leo
 <a href="http://leoeditor.com/leo_toc.html">Leo</a><br/>`leo網站`
+Leo:Ctrl + D U L R`對於資料位置的移動`
 #個人網頁
 <a href="http://mde.tw/2016fallcadp/blog/">虎科大MDE</a><br/>`MDE網頁`
 
