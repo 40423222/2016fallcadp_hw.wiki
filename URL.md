@@ -42,11 +42,11 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 #影片
 ###Online影片
 <a href="https://vimeo.com">video</a><br/>`影片區`<br/>
-#############################################編輯
+###編輯
 <a href="http://www.freemake.com/tw/free_video_converter/">freemake video converter</a><br/>`轉音樂檔`
-# Mercurial<br/>`聽說比git還好用`<br/>
+# Mercurial<br/>`聽說比git還好用`
 # Leo
-<a href="http://leoeditor.com/leo_toc.html">Leo</a><br/>`leo網站`<br/>
+<a href="http://leoeditor.com/leo_toc.html">Leo</a><br/>`leo網站`
 #個人網頁
 <a href="http://mde.tw/2016fallcadp/blog/">虎科大MDE</a><br/>`MDE網頁`
 
