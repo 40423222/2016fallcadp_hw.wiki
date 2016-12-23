@@ -39,10 +39,11 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 <a href="http://wiki.python.org.tw/Python/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%94%A8%E5%B0%B1%E4%B8%8A%E6%89%8B">python</a><br/>`python教學`
 ### 其他人之github
 <a href="https://github.com/chiamingyen/linkage">chiamingyen/linkage</a><br/>
-
-# Online影片
-<a href="https://vimeo.com">video</a><br/>`影片區`
-
+#影片
+##Online影片
+<a href="https://vimeo.com">video</a><br/>`影片區`<br/>
+##編輯
+<a href="http://www.freemake.com/tw/free_video_converter/">freemake video converter</a><br/>`轉音樂檔`
 # Mercurial<br/>`聽說比git還好用`<br/>
 # Leo
 <a href="http://leoeditor.com/leo_toc.html">Leo</a><br/>`leo網站`<br/>
@@ -50,14 +51,13 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 <a href="http://mde.tw/2016fallcadp/blog/">虎科大MDE</a><br/>`MDE網頁`
 
 <a href="https://40423222.github.io/2016fallcadp_hw/blog/">Me web page</a><br/>`個人網頁`<br/>
-<a href="https://40423222.github.io/#/">Me io web page</M><br/>`個人網頁`
+<a href="https://40423222.github.io/#/">Me io web page</a><br/>`個人網頁`
 
 <a href="http://mde.tw/#/">mde URL page</a><br/>`MDE連結網頁`
 
 
 <a href="https://www.typeform.com/">typeform</a><br/>`不知是啥`
 
-<a href="http://www.freemake.com/tw/free_video_converter/">freemake video converter</a><br/>`轉音樂檔`
 
 http://www.freecadweb.org/?lang=zh_TW
 
