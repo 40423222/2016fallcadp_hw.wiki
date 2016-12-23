@@ -19,6 +19,8 @@
 
 <a href="https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%88%B6%E5%8D%95%E4%BD%8D">units</a><br/>`單位`
 
+影片連結
+
 # Microsoft Word
 
 Alt+M = 前空行<br/>Ctrl+g = 搜尋
@@ -29,6 +31,8 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 <a href="http://ipctw.pixnet.net/blog/post/113230010-%5B%E9%9B%BB%E8%85%A6%E6%95%99%E5%AD%B8%5D2016%E6%9C%80%E6%96%B0%E9%9A%A8%E8%BA%AB%E7%A2%9F%E7%97%85%E6%AF%92:%E5%8F%AA%E6%9C%89%E5%87%BA%E7%8F%BE%E6%8D%B7%E5%BE%91(1">helper.vbs</a><br/>`隨身碟病毒 2016.12.21`
 
 # <a href=https://github.com/40423222/2016fallcadp_hw/wiki/URL#%E7%AD%89%E5%BE%85%E5%AE%8C%E6%88%90>等待完成</xc>
+
+# <a href="https://github.com/40423222/2016fallcadp_hw/wiki/code-page">指令</a><br/>
 <a href="https://www.google.com.tw/webhp?sourceid=chrome-instant&rlz=1C1DIMA_enTW708TW708&ion=1&espv=2&ie=UTF-8#q=git%20remote%20add">git remote add</a><br/>`可用於多倉儲的遠端同步`
 
 https://github.com/chiamingyen/linkage
