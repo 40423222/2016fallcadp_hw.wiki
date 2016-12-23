@@ -35,7 +35,10 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 
 # <a href="https://github.com/40423222/2016fallcadp_hw/wiki/code-page">指令</a><br/>
 <a href="https://www.google.com.tw/webhp?sourceid=chrome-instant&rlz=1C1DIMA_enTW708TW708&ion=1&espv=2&ie=UTF-8#q=git%20remote%20add">git remote add</a><br/>`可用於多倉儲的遠端同步`<br/>
-# 其他人之github
+#github<br/>
+##github問題<br/>
+<a href="http://wiki.python.org.tw/Python/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%94%A8%E5%B0%B1%E4%B8%8A%E6%89%8B">python</a><br/>`python教學`
+## 其他人之github<BR/>
 <a href="https://github.com/chiamingyen/linkage">chiamingyen/linkage</a><br/>
 
 # Online影片
@@ -45,10 +48,6 @@ Alt+M = 前空行<br/>Ctrl+g = 搜尋
 # Leo
 <a href="http://leoeditor.com/leo_toc.html">Leo</a><br/>`leo網站`
 
-<a href="http://wiki.python.org.tw/Python/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%94%A8%E5%B0%B1%E4%B8%8A%E6%89%8B">python</a><br/>`python教學`
-# 1
-##2
-### 3
 <a href="https://help.github.com/">github help</a><br/>`可回答關於github的問題`
 
 <a href="https://www.typeform.com/">typeform</a><br/>`不知是啥`
