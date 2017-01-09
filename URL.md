@@ -68,6 +68,10 @@ https://www.pinterest.com/merethyvartania/radiant/
 Ctrl+click and mid click = right click T
 
 git pull origin gh-pages或git pull 將已改變的遠端內容拉至近端<br/>
+
+#物價網站
+<a href="http://www.lme.com/">物價</a>
+
 # <a href=https://github.com/40423222/2016fallcadp_hw/wiki/URL#%E7%AD%89%E5%BE%85%E5%AE%8C%E6%88%90>等待完成</xc><br/>
 Microsoft Windows [版本 10.0.10586]
 (c) 2015 Microsoft Corporation. 著作權所有，並保留一切權利。
