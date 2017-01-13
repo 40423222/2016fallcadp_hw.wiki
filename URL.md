@@ -51,8 +51,10 @@ vrep.exe
 #個人網頁
 <a href="http://mde.tw/2016fallcadp/blog/">虎科大MDE</a><br/>`MDE網頁`
 
-<a href="https://40423222.github.io/2016fallcadp_hw/blog/">Me web page</a><br/>`個人網頁`<br/>
-<a href="https://40423222.github.io/#/">Me io web page</a><br/>`個人網頁`
+<a href="https://40423222.github.io/2016fallcadp_hw/blog/">Me web page</a><br/>`個人網誌`<br/>
+<a href="https://40423222.github.io/#/">Me io web page</a><br/>`個人投影片`
+
+<a href="https://40423222.github.io/2016fallcadp_hw/#/">個人投影片_hw</a>
 
 <a href="http://mde.tw/#/">mde URL page</a><br/>`MDE連結網頁`
 
