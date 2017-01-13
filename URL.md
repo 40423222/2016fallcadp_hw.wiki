@@ -1,4 +1,4 @@
-# <a href="https://github.com/mdecourse/2016fallcadp">課程內容</acs>
+# <a href="github.com/40423222/2016fallcadp_hw/wiki/WIKI#%E8%AA%B2%E7%A8%8B%E5%85%A7%E5%AE%B9">課程內容</acs>
 下載 <a href="https://140.130.17.101/download/?filepath=/home/yen/cmsimply/wsgi/local_data/downloads/mini2016fall_with_leo.7z">mini2016fall_with_leo.7z</a><br/>`近端工具`
 
 課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcadp.html <br />`Kmolab虎科大(MDE)`
