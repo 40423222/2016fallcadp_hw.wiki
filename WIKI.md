@@ -80,4 +80,258 @@ git pull origin gh-pages或git pull 將已改變的遠端內容拉至近端
 #物價網站
 <a href="http://www.lme.com/">物價</a>
 
+# <a href=https://github.com/40423222/2016fallcadp_hw/wiki/URL#%E7%AD%89%E5%BE%85%E5%AE%8C%E6%88%90>等待完成</xc><br/>
+Microsoft Windows [版本 10.0.10586]
+(c) 2015 Microsoft Corporation. 著作權所有，並保留一切權利。
 
+Y:\tmp\2016fallcadp_hw>git rm -f -r plugin/liquid_tags/test_data
+rm 'plugin/liquid_tags/test_data/content/notebooks/test_nbformat3.ipynb'
+rm 'plugin/liquid_tags/test_data/content/notebooks/test_nbformat4.ipynb'
+rm 'plugin/liquid_tags/test_data/content/test-ipython-notebook-nbformat3.md'
+rm 'plugin/liquid_tags/test_data/content/test-ipython-notebook-nbformat4.md'
+rm 'plugin/liquid_tags/test_data/flickr.json'
+rm 'plugin/liquid_tags/test_data/giphy.json'
+rm 'plugin/liquid_tags/test_data/pelicanconf.py'
+rm 'plugin/liquid_tags/test_data/pelicanhtml_2.tpl'
+rm 'plugin/liquid_tags/test_data/pelicanhtml_3.tpl'
+
+Y:\tmp\2016fallcadp_hw>git push origin gh-pages
+Username for 'https://github.com': 40423222
+Password for 'https://40423222@github.com':
+To https://github.com/40423222/2016fallcadp_hw.git
+ ! [rejected]        gh-pages -> gh-pages (fetch first)
+error: failed to push some refs to 'https://github.com/40423222/2016fallcadp_hw.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first merge the remote changes (e.g.,
+hint: 'git pull') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+Y:\tmp\2016fallcadp_hw>"git pull"
+'"git pull"' 不是內部或外部命令、可執行的程式或批次檔。
+
+Y:\tmp\2016fallcadp_hw>git pull
+remote: Counting objects: 3, done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 1), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), done.
+From https://github.com/40423222/2016fallcadp_hw
+   4f1a81c..0125b51  gh-pages   -> origin/gh-pages
+Updating 4f1a81c..0125b51
+Fast-forward
+ delete.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 delete.txt
+
+Y:\tmp\2016fallcadp_hw>git pull origin gh-pages
+From https://github.com/40423222/2016fallcadp_hw
+ * branch            gh-pages   -> FETCH_HEAD
+Already up-to-date.
+
+Y:\tmp\2016fallcadp_hw>git add -A
+
+Y:\tmp\2016fallcadp_hw>git commit -m "deletetest"
+[gh-pages 3b164bf] deletetest
+ 1 file changed, 1 deletion(-)
+ delete mode 100644 delete.txt
+
+Y:\tmp\2016fallcadp_hw>git commit -m "deletete"
+# On branch gh-pages
+# Your branch is ahead of 'origin/gh-pages' by 1 commit.
+#   (use "git push" to publish your local commits)
+#
+nothing to commit, working directory clean
+
+Y:\tmp\2016fallcadp_hw>git push origin gh-pages
+Username for 'https://github.com': 40423222
+Password for 'https://40423222@github.com':
+Counting objects: 3, done.
+Delta compression using up to 8 threads.
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (2/2), 221 bytes | 0 bytes/s, done.
+Total 2 (delta 1), reused 0 (delta 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local objects.
+To https://github.com/40423222/2016fallcadp_hw.git
+   0125b51..3b164bf  gh-pages -> gh-pages
+
+Y:\tmp\2016fallcadp_hw>git pull origin gh-pages
+From https://github.com/40423222/2016fallcadp_hw
+ * branch            gh-pages   -> FETCH_HEAD
+Already up-to-date.
+
+Y:\tmp\g10> git submodule init,
+usage: git core\git-submodule [--quiet] add [-b <branch>] [-f|--force] [--name <name>] [--reference <repository>] [--] <repository> [<path>]
+   or: git core\git-submodule [--quiet] status [--cached] [--recursive] [--] [<path>...]
+   or: git core\git-submodule [--quiet] init [--] [<path>...]
+   or: git core\git-submodule [--quiet] deinit [-f|--force] [--] <path>...
+   or: git core\git-submodule [--quiet] update [--init] [--remote] [-N|--no-fetch] [-f|--force] [--rebase] [--reference <repository>] [--merge] [--recursive] [--] [<path>...]
+   or: git core\git-submodule [--quiet] summary [--cached|--files] [--summary-limit <n>] [commit] [--] [<path>...]
+   or: git core\git-submodule [--quiet] foreach [--recursive] <command>
+   or: git core\git-submodule [--quiet] sync [--recursive] [--] [<path>...]
+
+Y:\tmp\g10>git pull origin gh-pages
+From https://github.com/40423222/2016fallcadp_bg10
+ * branch            gh-pages   -> FETCH_HEAD
+Already up-to-date.
+
+Y:\tmp\g10> git submodule init,
+usage: git core\git-submodule [--quiet] add [-b <branch>] [-f|--force] [--name <name>] [--reference <repository>] [--] <repository> [<path>]
+   or: git core\git-submodule [--quiet] status [--cached] [--recursive] [--] [<path>...]
+   or: git core\git-submodule [--quiet] init [--] [<path>...]
+   or: git core\git-submodule [--quiet] deinit [-f|--force] [--] <path>...
+   or: git core\git-submodule [--quiet] update [--init] [--remote] [-N|--no-fetch] [-f|--force] [--rebase] [--reference <repository>] [--merge] [--recursive] [--] [<path>...]
+   or: git core\git-submodule [--quiet] summary [--cached|--files] [--summary-limit <n>] [commit] [--] [<path>...]
+   or: git core\git-submodule [--quiet] foreach [--recursive] <command>
+   or: git core\git-submodule [--quiet] sync [--recursive] [--] [<path>...]
+
+Y:\tmp\g10> git submodule init
+Submodule '40423222' (https://github.com/40423222/2016fallcadp_hw.git) registered for path '40423222'
+Submodule '40423245' (https://github.com/40423245/2016fallcadp_hw.git) registered for path '40423245'
+Submodule '40423248' (https://github.com/40423248/2016fallcadp_hw.git) registered for path '40423248'
+Submodule '40423251' (https://github.com/40423251/2016fallcadp_hw.git) registered for path '40423251'
+
+Y:\tmp\g10> git submodule init
+
+Y:\tmp\g10>git submodule update
+Cloning into '40423222'...
+remote: Counting objects: 319, done.
+remote: Compressing objects: 100% (16/16), done.
+Rremote: Total 319 (delta 3), reused 0 (delta 0), pack-reused 302
+Receiving objects: 100% (319/319), 15.01 MiB | 821.00 KiB/s, done.
+Resolving deltas: 100% (87/87), done.
+Submodule path '40423222': checked out '0603000d4f3721e535001b315e69f19071beaba0'
+Cloning into '40423245'...
+remote: Counting objects: 1428, done.
+remote: Compressing objects: 100% (967/967), done.
+Receiving objects: 100% (1428/1428), 15.91 MiB | 793.00 KiB/s, done.
+emote: Total 1428 (delta 742), reused 0 (delta 0), pack-reused 331
+Resolving deltas: 100% (837/837), done.
+Submodule path '40423245': checked out '4c3e0b254a635dfcf90da7411fc883db9d6aeb28'
+Cloning into '40423248'...
+remote: Counting objects: 957, done.
+remote: Compressing objects: 100% (588/588), done.
+rRemote: Total 957 (delta 468), reused 0 (delta 0), pack-reused 308eceiving objects:  96% (919/957), 14.61 MiB | 2.67
+Receiving objects: 100% (957/957), 15.53 MiB | 2.97 MiB/s, done.
+Resolving deltas: 100% (565/565), done.
+Submodule path '40423248': checked out 'ec854620e14d815f85aeac040602aa34c286c735'
+Cloning into '40423251'...
+remote: Counting objects: 209, done.
+remote: Total 209 (delta 0), reused 0 (delta 0), pack-reused 209R
+Receiving objects: 100% (209/209), 514.56 KiB | 300.00 KiB/s, done.
+Resolving deltas: 100% (42/42), done.
+Submodule path '40423251': checked out 'fc85b5f60361e7f26708a95b42398f874a358fe8'
+
+
+Y:\tmp\g10>git rm -f -r plugin/liquid_tags/test_data
+fatal: pathspec 'plugin/liquid_tags/test_data' did not match any files
+
+Y:\tmp\g10>git submodule foreach "(git checkout gh-pages; git pull)&"
+Entering '40423222'
+Entering '40423245'
+Entering '40423248'
+Entering '40423251'
+
+Y:\tmp\g10>Previous HEAD position was 0603000... add blog and revral data
+Switched to branch 'gh-pages'
+Previous HEAD position was fc85b5f... add blog and reveal data
+Switched to branch 'gh-pages'
+Previous HEAD position was ec85462... add template
+Switched to branch 'gh-pages'
+Previous HEAD position was 4c3e0b2... add template
+Switched to branch 'gh-pages'
+Already up-to-date.
+Already up-to-date.
+Already up-to-date.
+remote: Counting objects: 7, done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 7 (delta 4), reused 7 (delta 4), pack-reused 0
+Unpacking objects: 100% (7/7), done.
+From https://github.com/40423248/2016fallcadp_hw
+   fd5c4f3..503d87a  gh-pages   -> origin/gh-pages
+Updating fd5c4f3..503d87a
+Fast-forward
+ data/Week11 hot pot.jpg | Bin 0 -> 246587 bytes
+ index.html              |  26 ++------------------------
+ users/yen.leo           |  42 ++++--------------------------------------
+ 3 files changed, 6 insertions(+), 62 deletions(-)
+ create mode 100644 data/Week11 hot pot.jpg
+
+Y:\tmp\g10>git add -A
+
+Y:\tmp\g10>git commit -m "Update"
+[gh-pages 836e28f] Update
+ 4 files changed, 4 insertions(+), 4 deletions(-)
+
+Y:\tmp\g10>git pull origin gh-pages
+From https://github.com/40423222/2016fallcadp_bg10
+ * branch            gh-pages   -> FETCH_HEAD
+Already up-to-date.
+
+Y:\tmp\g10>git status
+# On branch gh-pages
+# Your branch is ahead of 'origin/gh-pages' by 1 commit.
+#   (use "git push" to publish your local commits)
+#
+nothing to commit, working directory clean
+
+Y:\tmp\g10>git submodule foreach "(git checkout gh-pages; git pull)&"
+Entering '40423222'
+Already on 'gh-pages'
+Entering '40423245'
+Already on 'gh-pages'
+Entering '40423248'
+Already on 'gh-pages'
+Entering '40423251'
+
+Y:\tmp\g10>Already on 'gh-pages'
+Already up-to-date.
+Already up-to-date.
+Already up-to-date.
+remote: Counting objects: 5, done.
+remote: Compressing objects: 100% (1/1), done.
+remote: Total 5 (delta 3), reused 5 (delta 3), pack-reused 0
+Unpacking objects: 100% (5/5), done.
+From https://github.com/40423248/2016fallcadp_hw
+   503d87a..b6ab573  gh-pages   -> origin/gh-pages
+Updating 503d87a..b6ab573
+Fast-forward
+ index.html    |  71 ++++++++++++++++++++++++++++++++++++
+ users/yen.leo | 113 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++-
+ 2 files changed, 183 insertions(+), 1 deletion(-)
+
+Y:\tmp\g10>git add -A
+
+Y:\tmp\g10>git commit -m "Update"
+[gh-pages d462bb6] Update
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Y:\tmp\g10>git pull origin gh-pages
+From https://github.com/40423222/2016fallcadp_bg10
+ * branch            gh-pages   -> FETCH_HEAD
+Already up-to-date.
+
+Y:\tmp\g10>git commit -m "Update submodule"
+# On branch gh-pages
+# Your branch is ahead of 'origin/gh-pages' by 2 commits.
+#   (use "git push" to publish your local commits)
+#
+nothing to commit, working directory clean
+
+Y:\tmp\g10>git status
+# On branch gh-pages
+# Your branch is ahead of 'origin/gh-pages' by 2 commits.
+#   (use "git push" to publish your local commits)
+#
+nothing to commit, working directory clean
+
+Y:\tmp\g10>git push origin gh-pages
+Username for 'https://github.com': 40423222
+Password for 'https://40423222@github.com':
+Counting objects: 5, done.
+Delta compression using up to 8 threads.
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 518 bytes | 0 bytes/s, done.
+Total 4 (delta 2), reused 0 (delta 0)
+remote: Resolving deltas: 100% (2/2), completed with 1 local objects.
+To https://github.com/40423222/2016fallcadp_bg10.git
+   24c621d..d462bb6  gh-pages -> gh-pages
