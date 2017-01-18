@@ -1,1 +1,1 @@
-常使用的軟體:<a href="https://www.onshape.com/">Onshape</a>.<a href="https://github.com/40423222/2016fallcadp_hw/wiki/code-page">指令</a><br/><a href="https://vimeo.com">video</a>
+常使用的軟體:<a href="https://www.onshape.com/">Onshape</a>_<a href="https://github.com/40423222/2016fallcadp_hw/wiki/code-page">指令</a>_<a href="https://vimeo.com">video</a>
