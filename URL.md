@@ -5,9 +5,9 @@ https://github.com/getpelican/pelican-plugins/tree/master/summary<br/>`問題`
 
 https://cad.onshape.com/documents/b3bff29a858598055527e819/w/9d485c90e4c733671a5f2352/e/b950ca520c66dd33b519a481
 
-# <a href="https://bitbucket.org/">Bitbucket</a>
+# <a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#bitbucket">Bitbucket</a>
 <a href="https://bitbucket.org/">bitbucket</a><br/>`可有私人profile`
-#CAD
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#cad">CAD</a>
 ###<a href="https://www.opencascade.com/>opencascade"</a><br/>
 <a href="https://www.opencascade.com/>opencascade"</a><br/>`與其他軟體相容性強`
 ###<a href="http://www.freecadweb.org/?lang=zh_TW">FreeCAD</a>
@@ -24,36 +24,37 @@ https://cad.onshape.com/documents/b3bff29a858598055527e819/w/9d485c90e4c733671a5
 <a href="https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%88%B6%E5%8D%95%E4%BD%8D">units</a><br/>`單位`
 
 影片連結
-# Microsoft Word
+
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#microsoft-word">Microsoft Word</a>
 Alt+M = 前空行<br/>Ctrl+g = 搜尋
 
 <a href=https://tw.answers.yahoo.com/question/index?qid=20080917000010KK07272>特殊符號</a><br/>``u或案住Alt`
-# 防毒軟體
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#%E9%98%B2%E6%AF%92%E8%BB%9F%E9%AB%94">防毒軟體</a>
 <a href="http://ipctw.pixnet.net/blog/post/113230010-%5B%E9%9B%BB%E8%85%A6%E6%95%99%E5%AD%B8%5D2016%E6%9C%80%E6%96%B0%E9%9A%A8%E8%BA%AB%E7%A2%9F%E7%97%85%E6%AF%92:%E5%8F%AA%E6%9C%89%E5%87%BA%E7%8F%BE%E6%8D%B7%E5%BE%91(1">helper.vbs</a><br/>`隨身碟病毒 2016.12.21`
 
-# <a href="https://github.com/40423222/2016fallcadp_hw/wiki/code-page">指令</a><br/>
+# <a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#%E6%8C%87%E4%BB%A4">指令</a><br/>
 <a href="https://www.google.com.tw/webhp?sourceid=chrome-instant&rlz=1C1DIMA_enTW708TW708&ion=1&espv=2&ie=UTF-8#q=git%20remote%20add">git remote add</a><br/>`可用於多倉儲的遠端同步`<br/>
-#github<br/>
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#github">github</a>
 ###github問題
 <a href="https://help.github.com/">github help</a><br/>`可回答關於github的問題`<BR/>
 <a href="http://wiki.python.org.tw/Python/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%94%A8%E5%B0%B1%E4%B8%8A%E6%89%8B">python</a><br/>`python教學`
 ### 其他人之github
 <a href="https://github.com/chiamingyen/linkage">chiamingyen/linkage</a><br/>
-#影片
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#%E5%BD%B1%E7%89%87">影片</a>
 ###Online影片
 <a href="https://vimeo.com">video</a><br/>`影片區`<br/>
 ###編輯
 <a href="http://www.freemake.com/tw/free_video_converter/">freemake video converter</a><br/>`轉音樂檔`
-# Mercurial
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#mercurial">Mercurial</a>
 未有相關之料`聽說比git還好用`
-# Leo
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#leo">Leo</a>
 <a href="http://leoeditor.com/leo_toc.html">Leo</a><br/>`leo網站`
 <br/>Leo:Ctrl + D U L R`對於資料位置的移動`
 
-#組件模擬
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#%E7%B5%84%E4%BB%B6%E6%A8%A1%E6%93%AC">組件模擬</a>
 vrep.exe
 
-#個人網頁
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#%E5%80%8B%E4%BA%BA%E7%B6%B2%E9%A0%81">個人網頁</a>
 <a href="http://mde.tw/2016fallcadp/blog/">虎科大MDE</a><br/>`MDE網頁`
 
 <a href="https://40423222.github.io/2016fallcadp_hw/blog/">Me web page</a><br/>`個人網誌`<br/>
@@ -72,10 +73,10 @@ Ctrl+click and mid click = right click T
 
 git pull origin gh-pages或git pull 將已改變的遠端內容拉至近端<br/>
 
-#物價網站
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#%E7%89%A9%E5%83%B9%E7%B6%B2%E7%AB%99">物價網站</a>
 <a href="http://www.lme.com/">物價</a>
 
-# <a href=https://github.com/40423222/2016fallcadp_hw/wiki/URL#%E7%AD%89%E5%BE%85%E5%AE%8C%E6%88%90>等待完成</xc><br/>
+# <a href=https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#%E7%AD%89%E5%BE%85%E5%AE%8C%E6%88%90>等待完成</xc><br/>
 Microsoft Windows [版本 10.0.10586]
 (c) 2015 Microsoft Corporation. 著作權所有，並保留一切權利。
 
