@@ -4,7 +4,7 @@
 https://github.com/getpelican/pelican-plugins/tree/master/summary<br/>`問題`
 
 https://cad.onshape.com/documents/b3bff29a858598055527e819/w/9d485c90e4c733671a5f2352/e/b950ca520c66dd33b519a481
-
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#%E5%B0%8F%E7%B5%84%E6%88%90%E5%93%A1">小組成員</a>
 # <a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#bitbucket">Bitbucket</a>
 #<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#cad">CAD軟體</a>
 #<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#microsoft-word">Microsoft Word</a>
