@@ -15,7 +15,7 @@
 
 <a href="https://40423245.github.io/2017springcd_hw/#/">廖洪欽(40423245)</a><br>`網誌`
 
-<table border='1' width='100%'><tr><td colspan='9' style='text-align:center'>林稟儀(40423222)</td></tr><tr><td style='text-align:center' height='30'>楊俐瑾(40423202)</td><td style='text-align:center'  bgcolor='#FFD78C' height='30'>阮奕誠(40423217)</td><td style='text-align:center' height='30'>林建辰(40423221)</td><td>&nbsp;</td></tr><tr><td style='text-align:center' height='30'>張育誠(40423228)</td><td style='text-align:center'  bgcolor='#FFD78C' height='30'>廖洪欽(40423245)</td><td style='text-align:center' height='30'>蔡昆傑(40423248)</td><td>&nbsp;</td></tr><tr><td style='text-align:center'  bgcolor='#FFD78C' height='30'>賴信穎(40423251)</td></tr></table><br /><br />
+<table border='1' width='100%'><tr><td colspan='9' style='text-align:center'>組長:林稟儀(40423222)   副組長:林建辰(40423221)</td></tr><tr><td style='text-align:center' height='30'>楊俐瑾(40423202)</td><td style='text-align:center'  bgcolor='#FFD78C' height='30'>阮奕誠(40423217)</td><td style='text-align:center' height='30'>林建辰(40423221)</td><td>&nbsp;</td></tr><tr><td style='text-align:center' height='30'>張育誠(40423228)</td><td style='text-align:center'  bgcolor='#FFD78C' height='30'>廖洪欽(40423245)</td><td style='text-align:center' height='30'>蔡昆傑(40423248)</td><td style='text-align:center'  bgcolor='#FFD78C' height='30'>賴信穎(40423251)</td><td>&nbsp;</td></tr><tr></tr></table><br /><br />
 
 
 
