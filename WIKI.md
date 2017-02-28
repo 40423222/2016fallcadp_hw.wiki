@@ -9,7 +9,7 @@
 
 <a href="http://service.mde.tw/get_page/About">機械設計工程系學會資訊組</a><br/>`CADLAB 服務網站`
 
-#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI/_edit#%E5%B0%8F%E7%B5%84%E6%88%90%E5%93%A1">小組成員</a>
+#<a href="https://github.com/40423222/2016fallcadp_hw/wiki/WIKI#%E5%B0%8F%E7%B5%84%E6%88%90%E5%93%A1">小組成員</a>
 
 <a href="https://40423245.github.io/2017springcd_hw/#/">廖洪欽(40423245)</a><br/>`投影片`
 
